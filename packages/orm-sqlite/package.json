@@ -15,11 +15,11 @@
   },
   "dependencies": {
     "@socle/framework": "workspace:*",
-    "kysely": "^0.29.6"
+    "kysely": "^0.29.9"
   },
   "devDependencies": {
     "@socle/testing": "workspace:*",
     "@types/node": "^24.13.6",
-    "fast-check": "^4.10.2"
+    "fast-check": "^4.11.0"
   }
 }
