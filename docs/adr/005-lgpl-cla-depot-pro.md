@@ -21,7 +21,7 @@ Le modèle économique est open-core (cœur libre à 80 %, modules payants à 20
 ## Décision
 
 - Cœur sous **LGPL-3.0-only** (`LICENSE` + `COPYING` pour le texte GPL-3.0 auquel elle renvoie).
-- Modules Pro sous licence propriétaire **`LicenseRef-Socle-Pro`**, dans le **dépôt privé séparé** `Mehdi-afk/socle-erp-pro`, qui consomme le cœur comme dépendance versionnée (sous-module Git épinglé sur un tag pendant le développement).
+- Modules Pro sous licence propriétaire **`LicenseRef-Socle-Pro`**, dans le **dépôt privé séparé** `Mehdi-Messaoudene/socle-erp-pro`, qui consomme le cœur comme dépendance versionnée (sous-module Git épinglé sur un tag pendant le développement).
 - **CLA** obligatoire pour les contributions externes (`CLA.md`), qui autorise le relicenciement par le mainteneur. Le contrôle est **développé dans le projet** (workflow `cla.yml`, signatures dans la branche `cla-signatures`), sans service tiers, à la demande du mainteneur.
 - En-têtes **SPDX** obligatoires, vérifiés en local et en CI.
 

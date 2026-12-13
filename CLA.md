@@ -4,7 +4,7 @@
 
 **Version 0.1 — 2026-09-28**
 
-Le présent accord est conclu entre vous (« le Contributeur ») et **Messaoudene Mehdi** (« le Mainteneur »), mainteneur du projet Socle ERP (`github.com/Mehdi-afk/socle-erp`).
+Le présent accord est conclu entre vous (« le Contributeur ») et **Messaoudene Mehdi** (« le Mainteneur »), mainteneur du projet Socle ERP (`github.com/Mehdi-Messaoudene/socle-erp`).
 
 ## 1. Définitions
 

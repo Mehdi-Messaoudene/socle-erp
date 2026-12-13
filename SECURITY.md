@@ -9,7 +9,7 @@
 **Ne publiez jamais une vulnérabilité dans une issue, une discussion ou une pull request publique.**
 
 Utilisez le **signalement privé de GitHub** :
-<https://github.com/Mehdi-afk/socle-erp/security/advisories/new>
+<https://github.com/Mehdi-Messaoudene/socle-erp/security/advisories/new>
 
 À défaut, écrivez à <messaoudenemehdi0@gmail.com> avec pour objet `[SECURITY] socle-erp`.
 
@@ -55,7 +55,7 @@ Aucune version n'est encore publiée. Cette section sera complétée à la sorti
 **Never disclose a vulnerability in a public issue, discussion or pull request.**
 
 Use **GitHub private vulnerability reporting**:
-<https://github.com/Mehdi-afk/socle-erp/security/advisories/new>
+<https://github.com/Mehdi-Messaoudene/socle-erp/security/advisories/new>
 
 Alternatively, email <messaoudenemehdi0@gmail.com> with the subject `[SECURITY] socle-erp`.
 

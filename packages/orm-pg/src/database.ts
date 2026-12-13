@@ -19,9 +19,10 @@ export interface PgDatabaseOptions {
   readonly applicationName?: string | undefined;
 }
 
-const INT8 = 20;
-const DATE = 1082;
-const TIMESTAMPTZ = 1184;
+/** PostgreSQL type OID, as pg-types declares it (its `TypeId` enum). */
+type TypeId = Parameters<typeof pg.types.getTypeParser>[0];
+
+const { INT8, DATE, TIMESTAMPTZ } = pg.types.builtins;
 
 function parseInt8(text: string): number {
   const value = Number(text);
@@ -42,7 +43,7 @@ function parseInstant(text: string): string {
  * ISO 8601 UTC string (the driver would otherwise build local-time `Date` objects).
  */
 const types = {
-  getTypeParser(oid: number, format?: 'text' | 'binary'): (value: string) => unknown {
+  getTypeParser(oid: TypeId, format?: 'text' | 'binary'): (value: string) => unknown {
     if (oid === INT8) return parseInt8;
     if (oid === DATE) return (text: string) => text;
     if (oid === TIMESTAMPTZ) return parseInstant;
