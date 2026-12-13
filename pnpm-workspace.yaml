@@ -17,3 +17,19 @@ blockExoticSubdeps: true
 allowBuilds:
   # Its postinstall only runs `lefthook install`, which our own `prepare` script already does.
   lefthook: false
+
+# Security floors for transitive dependencies whose parents still pin a vulnerable range
+# (OSV scans of 2026-11-20 and 2026-12-13). Remove each entry once its parent ships the fixed version.
+overrides:
+  # jsdom → undici: GHSA-2m5v-pch6-74hx and 8 other advisories (dev only).
+  'undici@<8.12.2': ^8.12.2
+  # ajv → fast-uri, reached in production through fastify: GHSA-w74x-v6f9-j3xg and 3 others.
+  'fast-uri@>=3 <3.1.9': ^3.1.9
+  'fast-uri@>=4 <4.2.3': ^4.2.3
+  # eslint and api-extractor → minimatch 10: GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 and
+  # GHSA-3924-r96c-gp9w (dev only, fixed in 11).
+  'minimatch@>=10 <11.0.10': ^11.0.10
+  # stylelint → postcss → source-map-js: GHSA-68fv-2mgg-jv7q (dev only).
+  'source-map-js@<1.2.2': ^1.2.2
+  # eslint → cross-spawn: GHSA-ghv9-86vm-4v8m and 2 others (dev only, Windows).
+  'cross-spawn@<7.1.1': ^7.1.1

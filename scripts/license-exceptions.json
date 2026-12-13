@@ -3,6 +3,10 @@
     "license": "BlueOak-1.0.0",
     "reason": "Transitive dev-only dependency of eslint/typescript-eslint, never shipped. BlueOak-1.0.0 is a permissive OSI-approved license (no copyleft), compatible with LGPL and proprietary modules."
   },
+  "@isaacs/nonrecursive-glob-match": {
+    "license": "BlueOak-1.0.0",
+    "reason": "Transitive dev-only dependency of minimatch 11 (eslint, api-extractor), never shipped; pulled in by the minimatch security floor of pnpm-workspace.yaml. BlueOak-1.0.0 is a permissive OSI-approved license (no copyleft), compatible with LGPL and proprietary modules."
+  },
   "lru-cache": {
     "license": "BlueOak-1.0.0",
     "reason": "Transitive dev-only dependency of jsdom (test environment of the web client), never shipped. BlueOak-1.0.0 is a permissive OSI-approved license (no copyleft), compatible with LGPL and proprietary modules."
