@@ -14,7 +14,7 @@
 | D1 | Distribution | **SaaS hébergé + auto-hébergeable** (comme Odoo) | Une base PostgreSQL par client ; image Docker identique pour les deux modes |
 | D2 | Licence du cœur (80 %) | **LGPL-3.0-only** (comme Odoo Community) | Modules propriétaires autorisés par la licence elle-même ; CLA recommandé (voir §11) |
 | D3 | Licence des modules payants (20 %) | **Propriétaire** (`LicenseRef-Socle-Pro`) | Dépôt privé séparé, clés de licence signées |
-| D4 | Compte GitHub | **`Mehdi-afk`** — `socle-erp` (public) + `socle-erp-pro` (privé) | Dépôts créés en phase 0, avant toute ligne de code |
+| D4 | Compte GitHub | **`Mehdi-Messaoudene`** — `socle-erp` (public) + `socle-erp-pro` (privé) | Dépôts créés en phase 0, avant toute ligne de code |
 | D5 | Langage | **TypeScript de bout en bout** (justification §2) | Même définition de modèle côté serveur et côté client hors ligne |
 | D6 | Périmètre V1 | **Socle + gestion commerciale** : Contacts, Produits, Ventes, Achats, Stock, Facturation, localisations FR et DZ | Premier produit vendable à une PME |
 | D7 | Hors ligne | **Offline-first sur toute l'application** | Moteur de synchronisation conçu dès la phase 1, pas ajouté après |
@@ -158,7 +158,7 @@ flowchart LR
   JOBS --> GOT & MUS & AV & PA
 ```
 
-### 3.2 Structure du monorepo (`Mehdi-afk/socle-erp`, LGPL)
+### 3.2 Structure du monorepo (`Mehdi-Messaoudene/socle-erp`, LGPL)
 
 ```
 socle-erp/
@@ -201,7 +201,7 @@ socle-erp/
 └── CLA.md
 ```
 
-Le dépôt privé **`Mehdi-afk/socle-erp-pro`** a la même forme (`modules/` + `docs/`) et consomme le cœur comme dépendance versionnée (paquets `@socle/*` publiés sur GitHub Packages ; sous-module Git épinglé sur un tag pendant le développement).
+Le dépôt privé **`Mehdi-Messaoudene/socle-erp-pro`** a la même forme (`modules/` + `docs/`) et consomme le cœur comme dépendance versionnée (paquets `@socle/*` publiés sur GitHub Packages ; sous-module Git épinglé sur un tag pendant le développement).
 
 ### 3.3 Anatomie d'un module
 
@@ -661,18 +661,18 @@ La sécurité est une **procédure qui s'applique à chaque étape**, pas une ph
 
 | Élément | Valeur |
 |---|---|
-| Dépôt public | `github.com/Mehdi-afk/socle-erp` — LGPL-3.0 |
-| Dépôt privé | `github.com/Mehdi-afk/socle-erp-pro` — propriétaire |
+| Dépôt public | `github.com/Mehdi-Messaoudene/socle-erp` — LGPL-3.0 |
+| Dépôt privé | `github.com/Mehdi-Messaoudene/socle-erp-pro` — propriétaire |
 | Branches | *Trunk-based* : `main` protégée, branches courtes `feat/…`, `fix/…`, `sec/…` |
 | Commits | Conventional Commits, **signés** (SSH ou GPG) |
 | Versions | SemVer, `release-please` (changelog + tags automatiques) |
-| Registres | Images sur `ghcr.io/mehdi-afk/socle-erp` (public) et `…/socle-erp-pro` (privé) ; paquets `@socle/*` sur GitHub Packages |
+| Registres | Images sur `ghcr.io/mehdi-messaoudene/socle-erp` (public) et `…/socle-erp-pro` (privé) ; paquets `@socle/*` sur GitHub Packages |
 | Contribution | `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` (Contributor Covenant), **CLA Assistant** (§11), modèles d'issues et de PR |
 | Sécurité | Signalement privé de vulnérabilités, Dependabot, CodeQL, secret scanning + push protection, Scorecard |
 | Suivi | GitHub Projects (feuille de route par phase), Discussions pour la communauté |
 | Fichier `CLAUDE.md` | Règles de travail de Claude Code dans le dépôt (reprises du prompt) |
 
-> Le compte `Mehdi-afk` héberge déjà FleetOraDz, cabinet-medical et Bio-Interaction-DZ. Si tu crées plus tard une société éditrice, GitHub permet de **transférer** les deux dépôts vers une organisation sans perdre l'historique, les étoiles ni les issues.
+> Le compte `Mehdi-Messaoudene` héberge déjà FleetOraDz, cabinet-medical et Bio-Interaction-DZ. Si tu crées plus tard une société éditrice, GitHub permet de **transférer** les deux dépôts vers une organisation sans perdre l'historique, les étoiles ni les issues.
 
 ---
 

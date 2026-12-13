@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 env:
-  IMAGE: ghcr.io/mehdi-afk/socle-erp
+  IMAGE: ghcr.io/mehdi-messaoudene/socle-erp
   TRIVY_VERSION: 0.74.0
   TRIVY_SHA256: 2ae6fe3ee734b7fdf11335663e18c75ea12dccc76062f09f164a3b0f8be4371a
 
