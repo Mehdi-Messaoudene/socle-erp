@@ -1,3 +1,12 @@
 {
-  "signatures": []
+  "signatures": [
+    {
+      "login": "Mehdi-Messaoudene",
+      "id": 74276059,
+      "pr": 78,
+      "commentId": 7670881413,
+      "signedAt": "2026-12-13T10:52:57Z",
+      "claVersion": "f838bcf970bc222463a505e9901522eeec5db85a"
+    }
+  ]
 }
